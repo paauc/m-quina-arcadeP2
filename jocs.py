@@ -2,6 +2,7 @@ from robot import maquina
 
 def janken():
     print("--- BENVINGUT/DA A PEDRA, PAPER, TISORA ---")
+    print("")
     print("Introdueix una dificultad:")
     print("1. A 3 rondes")
     print("2. A 5 rondes")
