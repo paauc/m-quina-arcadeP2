@@ -13,8 +13,9 @@ if __name__ == "__main__":
             from jocs import janken
             janken()
         elif opcio == "2":
-            from jocs import endevina
-            endevina()
-        elif opcio == "S":
+            from jocs import nana
+            nana()
+        elif opcio == "s" or opcio == "S":
             print("Gràcies per jugar! Fins aviat!")
-            break
+            break   
+            
